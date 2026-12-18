@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Attendance Tracker — Best UI</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="top">
+      <h1>Attendance Tracker</h1>
+      <span id="statusBadge" class="badge">Checking...</span>
+    </header>
+
+    <section class="stats">
+      <div class="card"><p>Attended</p><h2 id="attendedVal">0</h2></div>
+      <div class="card"><p>Total</p><h2 id="totalVal">0</h2></div>
+      <div class="card"><p>Percentage</p><h2 id="pctVal">0%</h2></div>
+    </section>
+
+    <section class="controls">
+      <button id="addPresent" class="btn primary">+ Present</button>
+      <button id="addAbsent" class="btn">+ Absent</button>
+      <button id="resetBtn" class="btn ghost">Reset</button>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
